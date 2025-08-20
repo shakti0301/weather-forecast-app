@@ -1,0 +1,12 @@
+.InfoBox {
+  text-align: center;
+}
+
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+  border-radius: 10px;
+}
